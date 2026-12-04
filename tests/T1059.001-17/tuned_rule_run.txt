@@ -1,0 +1,68 @@
+
+ ██████╗██╗  ██╗ █████╗ ██╗███╗   ██╗███████╗ █████╗ ██╗    ██╗
+██╔════╝██║  ██║██╔══██╗██║████╗  ██║██╔════╝██╔══██╗██║    ██║
+██║     ███████║███████║██║██╔██╗ ██║███████╗███████║██║ █╗ ██║
+██║     ██╔══██║██╔══██║██║██║╚██╗██║╚════██║██╔══██║██║███╗██║
+╚██████╗██║  ██║██║  ██║██║██║ ╚████║███████║██║  ██║╚███╔███╔╝
+ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝ ╚══╝╚══╝
+    By WithSecure Countercept (@FranticTyping, @AlexKornitzer)
+
+[+] Loading detection rules from: C:\Tools\detection-lab\rules
+[+] Loaded 1 detection rules
+[+] Loading forensic artefacts from: sysmon.evtx (extensions: .evt, .evtx)
+[+] Loaded 1 forensic artefacts (1.1 MiB)
+[38;5;10m
+[+] Group: Sigma[0m
+┌─────────────────────┬─────────────────────────────────┬───────┬──────────────────────────┬──────────┬───────────┬───────────┬──────────────────────────────────────────┐
+│      timestamp      │           detections            │ count │  Event.System.Provider   │ Event ID │ Record ID │ Computer  │                Event Data                │
+├─────────────────────┼─────────────────────────────────┼───────┼──────────────────────────┼──────────┼───────────┼───────────┼──────────────────────────────────────────┤
+│ 2026-12-04 06:32:27 │ + Suspicious Encoded PowerShell │ 1     │ Microsoft-Windows-Sysmon │ 1        │ 737       │ win11-lab │ Image: C:\Windows\System32\WindowsPowerS │
+│                     │                                 │       │                          │          │           │           │ hell\v1.0\powershell.exe                 │
+│                     │                                 │       │                          │          │           │           │ RuleName: '-'                            │
+│                     │                                 │       │                          │          │           │           │ Description: Windows PowerShell          │
+│                     │                                 │       │                          │          │           │           │ OriginalFileName: PowerShell.EXE         │
+│                     │                                 │       │                          │          │           │           │ TerminalSessionId: 1                     │
+│                     │                                 │       │                          │          │           │           │ ParentCommandLine: '"cmd.exe" /c powersh │
+│                     │                                 │       │                          │          │           │           │ ell.exe -e JgAgACgAZwBjAG0AIAAoACcAaQBlA │
+│                     │                                 │       │                          │          │           │           │ HsAMAB9ACcAIAAtAGYAIAAnAHgAJwApACkAIAAoA │
+│                     │                                 │       │                          │          │           │           │ CIAVwByACIAKwAiAGkAdAAiACsAIgBlAC0ASAAiA │
+│                     │                                 │       │                          │          │           │           │ CsAIgBvAHMAdAAgACcASAAiACsAIgBlAGwAIgArA │
+│                     │                                 │       │                          │          │           │           │ CIAbABvACwAIABmAHIAIgArACIAbwBtACAAUAAiA │
+│                     │                                 │       │                          │          │           │           │ CsAIgBvAHcAIgArACIAZQByAFMAIgArACIAaAAiA │
+│                     │                                 │       │                          │          │           │           │ CsAIgBlAGwAbAAhACcAIgApAA=='             │
+│                     │                                 │       │                          │          │           │           │ Product: Microsoft® Windows® Operating S │
+│                     │                                 │       │                          │          │           │           │ ystem                                    │
+│                     │                                 │       │                          │          │           │           │ Company: Microsoft Corporation           │
+│                     │                                 │       │                          │          │           │           │ ParentProcessId: 7820                    │
+│                     │                                 │       │                          │          │           │           │ ParentUser: WIN11-LAB\vboxuser           │
+│                     │                                 │       │                          │          │           │           │ LogonGuid: '{a0910e04-5bf5-6b12-49ae-030 │
+│                     │                                 │       │                          │          │           │           │ 000000000}'                              │
+│                     │                                 │       │                          │          │           │           │ Hashes: MD5=909A2EEC5534F01DFF87B7D47E57 │
+│                     │                                 │       │                          │          │           │           │ BFF7,SHA256=D3B4B97C2BF97D70E5655FF4C4CA │
+│                     │                                 │       │                          │          │           │           │ 1D8CEF9DED51685CFD764247CFDA98EE68DF,IMP │
+│                     │                                 │       │                          │          │           │           │ HASH=AFACF6DC9041114B198160AAB4D0AE77    │
+│                     │                                 │       │                          │          │           │           │ ParentProcessGuid: '{a0910e04-5e7b-6b12- │
+│                     │                                 │       │                          │          │           │           │ bb00-000000000400}'                      │
+│                     │                                 │       │                          │          │           │           │ ProcessId: 5336                          │
+│                     │                                 │       │                          │          │           │           │ CurrentDirectory: C:\Users\vboxuser\AppD │
+│                     │                                 │       │                          │          │           │           │ ata\Local\Temp\                          │
+│                     │                                 │       │                          │          │           │           │ ProcessGuid: '{a0910e04-5e7b-6b12-bd00-0 │
+│                     │                                 │       │                          │          │           │           │ 00000000400}'                            │
+│                     │                                 │       │                          │          │           │           │ CommandLine: powershell.exe -e JgAgACgAZ │
+│                     │                                 │       │                          │          │           │           │ wBjAG0AIAAoACcAaQBlAHsAMAB9ACcAIAAtAGYAI │
+│                     │                                 │       │                          │          │           │           │ AAnAHgAJwApACkAIAAoACIAVwByACIAKwAiAGkAd │
+│                     │                                 │       │                          │          │           │           │ AAiACsAIgBlAC0ASAAiACsAIgBvAHMAdAAgACcAS │
+│                     │                                 │       │                          │          │           │           │ AAiACsAIgBlAGwAIgArACIAbABvACwAIABmAHIAI │
+│                     │                                 │       │                          │          │           │           │ gArACIAbwBtACAAUAAiACsAIgBvAHcAIgArACIAZ │
+│                     │                                 │       │                          │          │           │           │ QByAFMAIgArACIAaAAiACsAIgBlAGwAbAAhACcAI │
+│                     │                                 │       │                          │          │           │           │ gApAA==                                  │
+│                     │                                 │       │                          │          │           │           │ FileVersion: 10.0.26100.1 (WinBuild.1601 │
+│                     │                                 │       │                          │          │           │           │ 01.0800)                                 │
+│                     │                                 │       │                          │          │           │           │ User: WIN11-LAB\vboxuser                 │
+│                     │                                 │       │                          │          │           │           │ LogonId: '0x3ae49'                       │
+│                     │                                 │       │                          │          │           │           │ IntegrityLevel: High                     │
+│                     │                                 │       │                          │          │           │           │ ParentImage: C:\Windows\System32\cmd.exe │
+│                     │                                 │       │                          │          │           │           │ UtcTime: 2026-12-04 06:32:27.327         │
+└─────────────────────┴─────────────────────────────────┴───────┴──────────────────────────┴──────────┴───────────┴───────────┴──────────────────────────────────────────┘
+
+[+] 1 Detections found on 1 documents

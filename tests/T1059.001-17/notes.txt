@@ -1,0 +1,5 @@
+Test: T1059.001-17 (PowerShell command execution, obfuscated)
+Run at: <2026-12-04 06:32:27.327>
+Command line seen at Sysmon Event ID 1:
+powershell.exe -e  JgAgACgAZwBjAG0AIAAoACcAaQBlAHsAMAB9ACcAIAAtAGYAIAAnAHgAJwApACkAIAAoACIAVwByACIAKwAiAGkAdAAiACsAIgBlAC0ASAAiACsAIgBvAHMAdAAgACcASAAiACsAIgBlAGwAIgArACIAbABvACwAIABmAHIAIgArACIAbwBtACAAUAAiACsAIgBvAHcAIgArACIAZQByAFMAIgArACIAaAAiACsAIgBlAGwAbAAhACcAIgApAA==
+Observation: uses short flag -e, not enc
